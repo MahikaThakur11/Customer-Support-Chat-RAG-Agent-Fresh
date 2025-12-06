@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OpenAI API key
+.env
+
+# FAISS index and metadata (optional, large files)
+data/faiss.index
+data/meta.pkl
+data/meta.chunks.pkl
